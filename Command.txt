@@ -1,0 +1,5 @@
+Git status
+Git Init
+Git add .
+Git Commit
+git restore
