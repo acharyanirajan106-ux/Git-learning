@@ -1,6 +1,6 @@
 public class Gadu {
     public static void main(String[] args) {
         System.out.println("Hello, World!");
-        System.out.println("I am learning Python.");
+        System.out.println("I am learning Pythongitg and baclednd.");
     }
 }
